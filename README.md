@@ -1,6 +1,6 @@
 # ktpmpl-cfs
 
-[![Discord](https://img.shields.io/discord/735439472992321587.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/CXtqUZv)
+[![CI Check](https://github.com/thebigcrafter/ktpmpl-cfs/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/thebigcrafter/ktpmpl-cfs/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/thebigcrafter/ktpmpl-cfs?label=License)](LICENSE) [![Latest release](https://img.shields.io/github/v/release/thebigcrafter/ktpmpl-cfs?label=Latest%20release)](https://github.com/thebigcrafter/ktpmpl-cfs/releases/latest) [![Discord](https://img.shields.io/discord/735439472992321587.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/CXtqUZv)
 
 > [!IMPORTANT]
 > The `main` branch of thebigcrafter's ktpmpl-cfs virion is tailored mainly to work with the [Axolotl-PM](https://github.com/axolotl-pm/PocketMine-MP) server software. Support on other post-PMMP forks is not guaranteed or endorsed by thebigcrafter. If you would like to expand support into other post-PMMP forks, consider forking the [*`pm5-pmmp`*](https://github.com/thebigcrafter/ktpmpl-cfs/tree/pm5-pmmp) branch (which will bring you back to the original PMMP 5 version) into a new repository.
