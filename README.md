@@ -2,24 +2,25 @@
 
 [![Discord](https://img.shields.io/discord/735439472992321587.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/CXtqUZv)
 
-A PocketMine-MP virion to easily implement common functionalities on KygekTeam PocketMine-MP plugins (e.g. config version check). This virion alleviates the need to reuse the same codes over and over across KygekTeam plugins.
+A virion with common utilities for PocketMine-MP plugins maintained by KygekTeam.
 
 ## Features
 
-- Configration file version check
-- Plugin updates check in Poggit
-- Includes [UpdateNotfier](https://github.com/Ifera/UpdateNotifier) virion
+- Check and replace outdated configuration files
+- Check plugin versions against the preserved Poggit Archive catalog
+- Includes the [UpdateNotifier](https://github.com/Ifera/UpdateNotifier) update notification implementation
 
-## Usage & Contribution
+Poggit Archive is a preserved snapshot, so its release information is not live.
 
-**This virion is intended to be used only for KygekTeam plugins**, however you can contribute by forking this repository and [submitting a pull request](https://github.com/KygekTeam/ktpmpl-cfs/pulls).
+## Requirements
 
-## Upcoming Features
+- PHP 8.2
+- PocketMine-MP API 5.0.0 through 5.44.3
 
-We're still thinking and deciding for upcoming features. Meanwhile, you can request for new features by [creating an issue](https://github.com/KygekTeam/ktpmpl-cfs/issues).
+## Usage
 
-## Support & Contact
+Bundle this virion with your plugin. For a test plugin, see [`tests/KtpmplCfsTest`](tests/KtpmplCfsTest).
 
-If you found any bugs or want to give feedbacks, feel free to [create an issue](https://github.com/KygekTeam/ktpmpl-cfs/issues) on GitHub and wait for a KygekTeam staff to respond. 
+## Support
 
-Join our [Discord server](https://discord.gg/CXtqUZv) for latest updates, announcements and support from KygekTeam staffs and its members.
+Report bugs and request features in the [GitHub issue tracker](https://github.com/thebigcrafter/ktpmpl-cfs/issues). You can also join the [KygekTeam Discord server](https://discord.gg/CXtqUZv).
