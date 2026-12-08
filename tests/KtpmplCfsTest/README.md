@@ -1,12 +1,12 @@
 # KtpmplCfsTest
 
-A PocketMine-MP 5 plugin to test the ktpmpl-cfs virion.
+A PocketMine-MP 5 plugin to test the ktpmpl-cfs virion on Axolotl-PM.
 
 **WARNING:** **Do not** use this command in **production servers**! Only use this plugin for testing or debugging purposes in development server instances. Any damages or loss by using this plugin are **not under our responsibility nor warranty** in any way.
 
 ## Installation
 
-Build this test plugin with the `ktpmpl-cfs` virion bundled, then move the PHAR file to the `plugins` directory of your PocketMine-MP 5 server.
+Build this test plugin with the `ktpmpl-cfs` virion bundled, then move the PHAR file to the `plugins` directory of your Axolotl-PM server.
 
 ## Usage
 

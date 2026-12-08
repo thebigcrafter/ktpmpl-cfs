@@ -2,7 +2,10 @@
 
 [![Discord](https://img.shields.io/discord/735439472992321587.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/CXtqUZv)
 
-A virion with common utilities for PocketMine-MP plugins maintained by KygekTeam.
+> [!IMPORTANT]
+> The `main` branch of thebigcrafter's ktpmpl-cfs virion is tailored mainly to work with the [Axolotl-PM](https://github.com/axolotl-pm/PocketMine-MP) server software. Support on other post-PMMP forks is not guaranteed or endorsed by thebigcrafter. If you would like to expand support into other post-PMMP forks, consider forking the [*`pm5-pmmp`*](https://github.com/thebigcrafter/ktpmpl-cfs/tree/pm5-pmmp) branch (which will bring you back to the original PMMP 5 version) into a new repository.
+
+A virion with common utilities for Axolotl-PM plugins maintained by KygekTeam.
 
 ## Features
 
@@ -14,8 +17,8 @@ Poggit Archive is a preserved snapshot, so its release information is not live.
 
 ## Requirements
 
-- PHP 8.2
-- PocketMine-MP API 5.0.0 through 5.44.3
+- PHP 8.4
+- Axolotl-PM API 5.0.0 through release 5.52.0
 
 ## Usage
 

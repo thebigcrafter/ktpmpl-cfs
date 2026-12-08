@@ -1,0 +1,54 @@
+name: CI Check
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: PHP 8.4 and Axolotl-PM 5.52.0
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install Axolotl-PM PHP 8.4
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive="$RUNNER_TEMP/PHP-8.4-Linux-x86_64-PM5.tar.gz"
+          curl --fail --location --silent --show-error \
+            'https://github.com/axolotl-pm/PHP-Binaries/releases/download/pm5-php-8.4-latest/PHP-8.4-Linux-x86_64-PM5.tar.gz' \
+            --output "$archive"
+          echo '603bb1178cdcb95de2fb70da5d9130db6e61d792b3c40be6d367bc983b80fb09  '"$archive" | sha256sum --check --status
+          tar -xzf "$archive" -C "$RUNNER_TEMP"
+          php_dir="$RUNNER_TEMP/bin/php7/bin"
+          test -x "$php_dir/php"
+          echo "$php_dir" >> "$GITHUB_PATH"
+          "$php_dir/php" -v
+
+      - name: Verify PHP version
+        run: php -r 'exit(PHP_MAJOR_VERSION === 8 && PHP_MINOR_VERSION === 4 ? 0 : 1);'
+
+      - name: Validate analysis dependencies
+        run: composer validate --working-dir=tools --no-check-publish --strict
+
+      - name: Install analysis and API dependencies
+        run: composer install --working-dir=tools --no-interaction --prefer-dist --no-progress
+
+      - name: Check PHP syntax
+        run: find src tests -type f -name '*.php' -print0 | xargs -0 -n1 php -l
+
+      - name: Run PHPStan at max level
+        run: composer run analyse --working-dir=tools
