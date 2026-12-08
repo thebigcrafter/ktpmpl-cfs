@@ -39,7 +39,8 @@ jobs:
           "$php_dir/php" -v
 
       - name: Verify PHP version
-        run: php -r 'exit(PHP_MAJOR_VERSION === 8 && PHP_MINOR_VERSION === 4 ? 0 : 1);'
+        run: |
+          php -r 'if (PHP_MAJOR_VERSION !== 8 || PHP_MINOR_VERSION !== 4) { exit(1); }'
 
       - name: Validate analysis dependencies
         run: composer validate --working-dir=tools --no-check-publish --strict
