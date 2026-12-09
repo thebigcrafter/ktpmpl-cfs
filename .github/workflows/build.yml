@@ -1,0 +1,19 @@
+name: Build ktpmpl-cfs virion
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    uses: AxolotlBucketLabs/DevTools/.github/workflows/build-plugin.yml@ced366aefd00f3023100319bb69bc1d650a91ccc # DevTools v4
+    with:
+      type: virion
+      project: .
+      php-version: '8.4'
